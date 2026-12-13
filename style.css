@@ -1,0 +1,279 @@
+
+/* =================================
+   1. STYLE GENERAL
+================================= */
+/*l'etoile permet d’appliquer les mêmes propriétés à tous les éléments HTML de la page.*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    /*pour rendre le défilement de la page fluide.*/
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e8e6e8;
+    color: #263238;
+    line-height: 1.7;
+}
+
+
+/* =================================
+   2. EN-TETE
+================================= */
+
+header {
+    background: linear-gradient(135deg, #142850, #4b36a8);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 17px;
+    color: #e0e7ff;
+}
+
+
+/* =================================
+   3. MENU DE NAVIGATION
+================================= */
+
+nav {
+    background-color: #102040;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #72d6ff;
+}
+
+
+/* =================================
+   4. CONTENU PRINCIPAL
+================================= */
+
+main {
+    width: 85%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: rgb(172, 232, 238);
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+
+/* =================================
+   5. TITRES ET PARAGRAPHES
+================================= */
+
+h2 {
+    color: #253d80;
+    font-size: 25px;
+    margin-bottom: 18px;
+    border-left: 5px solid #6554c0;
+    padding-left: 12px;
+}
+
+h3 {
+    color: #4b36a8;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+
+/* =================================
+   6. LISTES
+================================= */
+
+ul {
+    padding-left: 25px;
+}
+
+main ul li {
+    margin-bottom: 10px;
+}
+
+
+/* =================================
+   7. IMAGES
+================================= */
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.image-principale {
+    width: 75%;
+    max-height: 350px;
+    object-fit: cover;
+}
+
+
+/* =================================
+   8. ARTICLES
+================================= */
+
+article {
+    background-color: #f3f5ff;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    border-left: 4px solid #6554c0;
+}
+
+
+/* =================================
+   9. LIENS
+================================= */
+
+a {
+    color: #4937a5;
+    transition: 0.3s;
+}
+
+main a {
+    font-weight: bold;
+}
+
+main a:hover {
+    color: #008bb5;
+    text-decoration: underline;
+}
+
+
+/* =================================
+   10. TABLEAU
+================================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #d5dbea;
+    padding: 14px;
+    text-align: center;
+}
+
+th {
+    background-color: #253d80;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #eef1fa;
+}
+
+tr:hover {
+    background-color: #e0e7ff;
+}
+
+
+/* =================================
+   11. PIED DE PAGE
+================================= */
+
+footer {
+    background-color: #102040;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    text-align: center;
+    margin: 5px;
+}
+
+
+/* =================================
+   12. RESPONSIVE DESIGN
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    .image-principale {
+        width: 100%;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
